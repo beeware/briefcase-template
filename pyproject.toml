@@ -11,13 +11,13 @@ pre-commit = [
     "pre-commit == 4.7.0",
 ]
 tox = [
-    "tox-uv == 1.37.0",
+    "tox-uv == 1.37.10",
 ]
 verify = [
-    "ruff == 0.17.2",
+    "ruff == 0.17.6",
 ]
 test = [
-    "pytest == 9.1.1",
+    "pytest == 9.2.0",
     {include-group = "briefcase"},
     {include-group = "verify"},
 ]
